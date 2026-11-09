@@ -1,16 +1,32 @@
-# ⚡ NOMINA-MATRIX
+# ⚡ NOMINA-MATRIX — Net-to-Gross Payroll Solver & IMSS 2026 Matrix
 
-[![CI](https://github.com/iamhuitron/nomina-matrix/actions/workflows/ci.yml/badge.svg)](https://github.com/iamhuitron/nomina-matrix/actions)
-[![Next.js 15](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)](https://nextjs.org/)
-[![React 19](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
-[![Vitest](https://img.shields.io/badge/Vitest-3.0-6e9f18?style=flat-square&logo=vitest)](https://vitest.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](https://opensource.org/licenses/MIT)
+<p align="left">
+  <a href="https://iamhuitron.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-iamhuitron.vercel.app-B89758?style=for-the-badge&logo=vercel&logoColor=FAF8F5&labelColor=141210" alt="Portfolio" /></a>
+  <a href="https://github.com/iamhuitron"><img src="https://img.shields.io/badge/AUTHOR-@iamhuitron-1D1A16?style=for-the-badge&logo=github&logoColor=D4B87A&labelColor=141210" alt="Author" /></a>
+  <a href="https://github.com/Xaol-Studio"><img src="https://img.shields.io/badge/STUDIO-@Xaol--Studio-1D1A16?style=for-the-badge&logo=github&logoColor=D4B87A&labelColor=141210" alt="Studio" /></a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/iamhuitron/nomina-matrix/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-Passing-1B3B2B?style=flat-square&logo=githubactions&logoColor=D4B87A&labelColor=141210" alt="CI" /></a>
+  <img src="https://img.shields.io/badge/Next.js_15-React_19-1D1A16?style=flat-square&logo=next.js&logoColor=D4B87A&labelColor=141210" alt="Next.js 15" />
+  <img src="https://img.shields.io/badge/TypeScript-5.7-1D1A16?style=flat-square&logo=typescript&logoColor=D4B87A&labelColor=141210" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Fiscal-ISR_Art._96_&_IMSS_2026-611624?style=flat-square&labelColor=141210&logoColor=FAF8F5" alt="Fiscal" />
+  <img src="https://img.shields.io/badge/Vitest-12_Passing-1B3B2B?style=flat-square&logo=vitest&logoColor=D4B87A&labelColor=141210" alt="Vitest" />
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-1D1A16?style=flat-square&labelColor=141210&logoColor=D4B87A" alt="License" /></a>
+</p>
 
 > **High-performance Mexican Payroll Reverse-Engineering (Net-to-Gross) Engine, Social Security Matrix (IMSS 5 Branches 2026), and Labor Termination Simulator (LFT / SAT Art. 93).** 100% Client-side in-memory computation with sub-cent precision.
 
-Created by **[Ian Miguel Delgado Huitron](https://portfolio-pink-five-jaih91sunw.vercel.app/)** (@iamhuitron)  
-*UNAM Informatics undergraduate (FES Cuautitlán) & Fiscal Accounting Specialist.*
+Created by **[Ian Miguel Delgado Huitrón](https://iamhuitron.vercel.app/)** (`@iamhuitron`) · Co-Founder at **[@Xaol-Studio](https://github.com/Xaol-Studio)**  
+*UNAM Informatics (FES Cuautitlán) · Google Student Ambassador 2026 · Fiscal & Data Engineering.*
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#141210', 'primaryTextColor': '#FAF8F5', 'primaryBorderColor': '#B89758', 'lineColor': '#B89758', 'secondaryColor': '#1D1A16', 'tertiaryColor': '#0D0C0A', 'mainBkg': '#141210', 'nodeBorder': '#B89758', 'clusterBkg': '#0D0C0A', 'clusterBorder': '#262420', 'titleColor': '#D4B87A', 'edgeLabelBackground': '#141210', 'fontFamily': 'JetBrains Mono, Plus Jakarta Sans, sans-serif' }}}%%
+flowchart LR
+    A["Target Net Salary<br/>(e.g. $35,000 MXN)"] --> B["Bisection Solver<br/>[Net, 2.8 × Net] (<25 iter)"]
+    B --> C["Forward Payroll Engine<br/>SBC Factor · ISR Art. 96 · IMSS 5-Branch"]
+    C -->|Error < $0.005 MXN| D["Exact Gross Salary +<br/>Employer Burden & CFDI 1.2 XLSX"]
+```
 
 ---
 
