@@ -1,4 +1,4 @@
-# ⚡ NOMINA-MATRIX — Net-to-Gross Payroll Solver & IMSS 2026 Matrix
+# NOMINA-MATRIX — Net-to-Gross Payroll Solver & IMSS 2026 Matrix
 
 <p align="left">
   <a href="https://iamhuitron.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-iamhuitron.vercel.app-B89758?style=for-the-badge&logo=vercel&logoColor=FAF8F5&labelColor=141210" alt="Portfolio" /></a>
@@ -7,17 +7,18 @@
 </p>
 
 <p align="left">
-  <a href="https://github.com/iamhuitron/nomina-matrix/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-Passing-1B3B2B?style=flat-square&logo=githubactions&logoColor=D4B87A&labelColor=141210" alt="CI" /></a>
+  <a href="https://github.com/iamhuitron/nomina-matrix/actions/workflows/ci.yml"><img src="https://github.com/iamhuitron/nomina-matrix/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <img src="https://img.shields.io/badge/Next.js_15-React_19-1D1A16?style=flat-square&logo=next.js&logoColor=D4B87A&labelColor=141210" alt="Next.js 15" />
   <img src="https://img.shields.io/badge/TypeScript-5.7-1D1A16?style=flat-square&logo=typescript&logoColor=D4B87A&labelColor=141210" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Fiscal-ISR_Art._96_&_IMSS_2026-611624?style=flat-square&labelColor=141210&logoColor=FAF8F5" alt="Fiscal" />
-  <img src="https://img.shields.io/badge/Vitest-12_Passing-1B3B2B?style=flat-square&logo=vitest&logoColor=D4B87A&labelColor=141210" alt="Vitest" />
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-1D1A16?style=flat-square&labelColor=141210&logoColor=D4B87A" alt="License" /></a>
 </p>
 
+![NOMINA-MATRIX live preview](./assets/preview.png)
+
 > **High-performance Mexican Payroll Reverse-Engineering (Net-to-Gross) Engine, Social Security Matrix (IMSS 5 Branches 2026), and Labor Termination Simulator (LFT / SAT Art. 93).** 100% Client-side in-memory computation with sub-cent precision.
 
-Created by **[Ian Miguel Delgado Huitrón](https://iamhuitron.vercel.app/)** (`@iamhuitron`) · Co-Founder at **[@Xaol-Studio](https://github.com/Xaol-Studio)**  
+Created by **[Ian Miguel Delgado Huitrón](https://iamhuitron.vercel.app/)** (`@iamhuitron`) · Founder at **[@Xaol-Studio](https://github.com/Xaol-Studio)**  
 *UNAM Informatics (FES Cuautitlán) · Google Student Ambassador 2026 · Fiscal & Data Engineering.*
 
 ```mermaid
@@ -30,7 +31,7 @@ flowchart LR
 
 ---
 
-## 📌 Problem & Strategic Value
+## Problem & Strategic Value
 
 In Mexico, calculating corporate payroll is notoriously complex due to non-linear, multi-tiered fiscal regulations:
 1. **The Net-to-Gross Challenge:** When a candidate asks for *$35,000 MXN net ("libres")*, solving the required gross salary involves inverting piecewise convex progressive income tax curves (ISR Art. 96) alongside variable social security contributions (IMSS).
@@ -42,7 +43,7 @@ In Mexico, calculating corporate payroll is notoriously complex due to non-linea
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * ⚡ **Algorithmic Net-to-Gross Solver:** High-precision Binary Search algorithm that converges to the exact gross salary down to $\pm \$0.005$ MXN in $< 25$ iterations ($< 0.5$ ms).
 * 🏛️ **IMSS 2026 5-Branch Matrix:** Granular breakdown of both Employee (*Deducciones Obreras*) and Employer (*Cargas Patronales*) contributions:
