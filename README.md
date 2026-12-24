@@ -14,7 +14,7 @@
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-1D1A16?style=flat-square&labelColor=141210&logoColor=D4B87A" alt="License" /></a>
 </p>
 
-![NOMINA-MATRIX live preview](./assets/preview.png)
+![NOMINA-MATRIX interactive demo](./assets/demo.gif)
 
 > **High-performance Mexican Payroll Reverse-Engineering (Net-to-Gross) Engine, Social Security Matrix (IMSS 5 Branches 2026), and Labor Termination Simulator (LFT / SAT Art. 93).** 100% Client-side in-memory computation with sub-cent precision.
 
