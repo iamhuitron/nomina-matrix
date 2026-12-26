@@ -27,4 +27,14 @@ describe("Cálculo de ISR Art. 96 LISR", () => {
     // La retención quincenal debe ser exactamente la mitad de la retención mensual equivalente
     expect(isrQuincenal.retainedTax * 2).toBeCloseTo(isrMensual.retainedTax, 0);
   });
+
+  it("asigna tramo correcto en valores fraccionarios entre límites y debajo de $0.01", () => {
+    const gap = calculateISR(746.045, "mensual");
+    expect(gap.marginalRate).toBe(6.4);
+    expect(gap.retainedTax).toBeLessThan(20);
+
+    const low = calculateISR(0.005, "mensual");
+    expect(low.marginalRate).toBe(1.92);
+    expect(low.retainedTax).toBe(0);
+  });
 });
