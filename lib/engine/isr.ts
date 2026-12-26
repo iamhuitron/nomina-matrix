@@ -27,13 +27,18 @@ export function calculateISR(
 
   const monthlyIncome = taxableIncome * monthlyFactor;
 
-  // Ubicar tramo en la tabla del Art. 96 LISR
-  const bracket =
-    ISR_TABLE_MONTHLY.find(
-      (b) => monthlyIncome >= b.lowerLimit && monthlyIncome <= b.upperLimit
-    ) || ISR_TABLE_MONTHLY[ISR_TABLE_MONTHLY.length - 1];
+  // Ubicar tramo en la tabla del Art. 96 LISR sin huecos de centavos entre límites
+  const roundedMonthly = Math.round(monthlyIncome * 100) / 100;
+  let bracket = ISR_TABLE_MONTHLY[0];
+  for (const b of ISR_TABLE_MONTHLY) {
+    if (roundedMonthly >= b.lowerLimit) {
+      bracket = b;
+    } else {
+      break;
+    }
+  }
 
-  const excess = monthlyIncome - bracket.lowerLimit;
+  const excess = Math.max(0, monthlyIncome - bracket.lowerLimit);
   const marginalTaxMonthly = excess * bracket.rate;
   const grossTaxMonthly = marginalTaxMonthly + bracket.fixedFee;
 
