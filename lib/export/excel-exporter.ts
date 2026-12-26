@@ -5,6 +5,10 @@ import {
   BatchSummary,
 } from "../types/payroll";
 
+function sanitizeCell(value: string): string {
+  return /^[=+\-@\t\r]/.test(value) ? `'${value}` : value;
+}
+
 export function exportPayrollWorkbook(
   payroll: PayrollCalculationResult,
   batch?: BatchSummary,
@@ -15,8 +19,8 @@ export function exportPayrollWorkbook(
   // HOJA 1: RESUMEN SALARIAL Y DEDUCCIONES
   const salaryData = [
     ["NOMINA-MATRIX: DICTAMEN SALARIAL MEXICANO 2026", ""],
-    ["Colaborador:", payroll.config.name || "Colaborador"],
-    ["Puesto:", payroll.config.position || "General"],
+    ["Colaborador:", sanitizeCell(payroll.config.name || "Colaborador")],
+    ["Puesto:", sanitizeCell(payroll.config.position || "General")],
     ["Periodicidad:", payroll.config.periodicity.toUpperCase()],
     ["Antigüedad (Años):", payroll.config.seniorityYears],
     ["", ""],
@@ -62,10 +66,10 @@ export function exportPayrollWorkbook(
   if (batch) {
     const batchRows = [
       ["ID", "NOMBRE", "PUESTO", "SUELDO BRUTO", "ISR RETENIDO", "IMSS OBRERO", "SUELDO NETO", "COSTO TOTAL EMPRESA"],
-      ...batch.results.map((r) => [
-        r.config.name,
-        r.config.position,
-        r.config.salary,
+      ...batch.results.map((r, i) => [
+        `EMP-${String(i + 1).padStart(2, "0")}`,
+        sanitizeCell(r.config.name),
+        sanitizeCell(r.config.position),
         r.grossSalary,
         r.isr.retainedTax,
         r.imss.totalEmployee,
