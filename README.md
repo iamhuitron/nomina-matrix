@@ -1,7 +1,7 @@
 # NOMINA-MATRIX — Net-to-Gross Payroll Solver & IMSS 2026 Matrix
 
 <p align="left">
-  <a href="https://iamhuitron.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-iamhuitron.vercel.app-B89758?style=for-the-badge&logo=vercel&logoColor=FAF8F5&labelColor=141210" alt="Portfolio" /></a>
+  <a href="https://iamhuitron.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-iamhuitron.dev-B89758?style=for-the-badge&logo=vercel&logoColor=FAF8F5&labelColor=141210" alt="Portfolio" /></a>
   <a href="https://github.com/iamhuitron"><img src="https://img.shields.io/badge/AUTHOR-@iamhuitron-1D1A16?style=for-the-badge&logo=github&logoColor=D4B87A&labelColor=141210" alt="Author" /></a>
   <a href="https://github.com/Xaol-Studio"><img src="https://img.shields.io/badge/STUDIO-@Xaol--Studio-1D1A16?style=for-the-badge&logo=github&logoColor=D4B87A&labelColor=141210" alt="Studio" /></a>
 </p>
@@ -18,7 +18,7 @@
 
 > **High-performance Mexican Payroll Reverse-Engineering (Net-to-Gross) Engine, Social Security Matrix (IMSS 5 Branches 2026), and Labor Termination Simulator (LFT / SAT Art. 93).** 100% Client-side in-memory computation with sub-cent precision.
 
-Created by **[Ian Miguel Delgado Huitrón](https://iamhuitron.vercel.app/)** (`@iamhuitron`) · Founder at **[@Xaol-Studio](https://github.com/Xaol-Studio)**  
+Created by **[Ian Miguel Delgado Huitrón](https://iamhuitron.dev/)** (`@iamhuitron`) · Founder at **[@Xaol-Studio](https://xaol.iamhuitron.dev)**  
 *UNAM Informatics (FES Cuautitlán) · Google Student Ambassador 2026 · Fiscal & Data Engineering.*
 
 ```mermaid
